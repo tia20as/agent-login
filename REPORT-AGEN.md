@@ -43,3 +43,13 @@ Buat agen sebelah yang mau bantu quest/task Pedro.
 - Pakai sesi yang sudah login, jangan logout
 - Join server resmi quest saja, jangan spam chat/DM, jangan klik link mencurigakan
 - Verifikasi email lewat Gmail terhubung, Pedro approve kartu saja
+
+## Email
+- Email utama: tiacantik6789@gmail.com (Gmail terhubung)
+- Kode email diambil agen dari Gmail, Pedro approve kartu saja, jangan ketik kode di chat
+- Login Google dulu bila tersedia
+
+## WhatsApp
+- WhatsApp Pedro: nomor tidak dicatat di repo publik
+- Masuk hanya lewat pairing resmi di HP Pedro, jangan minta kode pairing di chat
+- Jangan spam chat/grup, kirim hanya yang Pedro minta
